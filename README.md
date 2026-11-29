@@ -78,6 +78,7 @@
 | [0983-minimum-cost-for-tickets](https://github.com/Aradhya896/dsa/tree/master/0983-minimum-cost-for-tickets) |
 | [1004-max-consecutive-ones-iii](https://github.com/Aradhya896/dsa/tree/master/1004-max-consecutive-ones-iii) |
 | [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/Aradhya896/dsa/tree/master/1008-construct-binary-search-tree-from-preorder-traversal) |
+| [1020-number-of-enclaves](https://github.com/Aradhya896/dsa/tree/master/1020-number-of-enclaves) |
 | [1035-uncrossed-lines](https://github.com/Aradhya896/dsa/tree/master/1035-uncrossed-lines) |
 | [1043-partition-array-for-maximum-sum](https://github.com/Aradhya896/dsa/tree/master/1043-partition-array-for-maximum-sum) |
 | [1046-last-stone-weight](https://github.com/Aradhya896/dsa/tree/master/1046-last-stone-weight) |
@@ -629,6 +630,7 @@
 | [0733-flood-fill](https://github.com/Aradhya896/dsa/tree/master/0733-flood-fill) |
 | [0741-cherry-pickup](https://github.com/Aradhya896/dsa/tree/master/0741-cherry-pickup) |
 | [0931-minimum-falling-path-sum](https://github.com/Aradhya896/dsa/tree/master/0931-minimum-falling-path-sum) |
+| [1020-number-of-enclaves](https://github.com/Aradhya896/dsa/tree/master/1020-number-of-enclaves) |
 | [1277-count-square-submatrices-with-all-ones](https://github.com/Aradhya896/dsa/tree/master/1277-count-square-submatrices-with-all-ones) |
 | [1572-matrix-diagonal-sum](https://github.com/Aradhya896/dsa/tree/master/1572-matrix-diagonal-sum) |
 | [2267-check-if-there-is-a-valid-parentheses-string-path](https://github.com/Aradhya896/dsa/tree/master/2267-check-if-there-is-a-valid-parentheses-string-path) |
@@ -685,6 +687,7 @@
 | [0547-number-of-provinces](https://github.com/Aradhya896/dsa/tree/master/0547-number-of-provinces) |
 | [0617-merge-two-binary-trees](https://github.com/Aradhya896/dsa/tree/master/0617-merge-two-binary-trees) |
 | [0733-flood-fill](https://github.com/Aradhya896/dsa/tree/master/0733-flood-fill) |
+| [1020-number-of-enclaves](https://github.com/Aradhya896/dsa/tree/master/1020-number-of-enclaves) |
 ## Binary Tree
 |  |
 | ------- |
@@ -714,6 +717,7 @@
 | [0617-merge-two-binary-trees](https://github.com/Aradhya896/dsa/tree/master/0617-merge-two-binary-trees) |
 | [0733-flood-fill](https://github.com/Aradhya896/dsa/tree/master/0733-flood-fill) |
 | [0938-range-sum-of-bst](https://github.com/Aradhya896/dsa/tree/master/0938-range-sum-of-bst) |
+| [1020-number-of-enclaves](https://github.com/Aradhya896/dsa/tree/master/1020-number-of-enclaves) |
 | [1382-balance-a-binary-search-tree](https://github.com/Aradhya896/dsa/tree/master/1382-balance-a-binary-search-tree) |
 ## Binary Search Tree
 |  |
@@ -811,6 +815,7 @@
 | ------- |
 | [0200-number-of-islands](https://github.com/Aradhya896/dsa/tree/master/0200-number-of-islands) |
 | [0547-number-of-provinces](https://github.com/Aradhya896/dsa/tree/master/0547-number-of-provinces) |
+| [1020-number-of-enclaves](https://github.com/Aradhya896/dsa/tree/master/1020-number-of-enclaves) |
 ## Graph Theory
 |  |
 | ------- |
