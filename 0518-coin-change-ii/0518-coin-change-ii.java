@@ -1,30 +1,31 @@
-
-    class Solution {
-    int dp[][]= new int[302][5010];
-    int func(int coins[],int amount,int idx,int sum){
-        
-       
-
-        if(sum==amount){
-            return 1;
-        }if(sum>amount || idx>=coins.length){
-            return 0;
-        }
-        if(dp[idx][sum]!=-1){
-            return dp[idx][sum];
-        }int c1=func(coins,amount,idx,sum+coins[idx]);
-        int c2=func(coins,amount,idx+1,sum);
-       return dp[idx][sum]=c1+c2;
-    }
-    
+class Solution {
     public int change(int amount, int[] coins) {
-       // int dp[][]=new int[302][5010];
-        for(int i[]:dp){
-            
-            Arrays.fill(i,-1);
-        }
 
-        return func(coins,amount,0,0);
+        int n=coins.length;
+        int dp[][]=new int[n][amount+1];
+        for(int i[]:dp){
+          Arrays.fill(i,-1);
+        }
+        
+        return func(n-1,amount,coins,dp);
+    }
+    int func(int i,int amt,int coins[],int dp[][]){
+        
+        if(amt==0 ){
+            return 1;
+        }
+        if(i==0){
+           if(amt%coins[0]==0)return 1;
+           return 0;
+}        if(dp[i][amt]!=-1){
+    return dp[i][amt];
+}
+
+int take=0;
+        if(coins[i]<=amt){
+        take=func(i,amt-coins[i],coins,dp);
+        }int nottake=func(i-1,amt,coins,dp);
+         return dp[i][amt]=take+nottake;
     }
     
 }
