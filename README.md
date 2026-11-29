@@ -55,6 +55,7 @@
 | [0495-teemo-attacking](https://github.com/Aradhya896/dsa/tree/master/0495-teemo-attacking) |
 | [0496-next-greater-element-i](https://github.com/Aradhya896/dsa/tree/master/0496-next-greater-element-i) |
 | [0503-next-greater-element-ii](https://github.com/Aradhya896/dsa/tree/master/0503-next-greater-element-ii) |
+| [0518-coin-change-ii](https://github.com/Aradhya896/dsa/tree/master/0518-coin-change-ii) |
 | [0560-subarray-sum-equals-k](https://github.com/Aradhya896/dsa/tree/master/0560-subarray-sum-equals-k) |
 | [0561-array-partition](https://github.com/Aradhya896/dsa/tree/master/0561-array-partition) |
 | [0622-design-circular-queue](https://github.com/Aradhya896/dsa/tree/master/0622-design-circular-queue) |
@@ -197,6 +198,7 @@
 | [0494-target-sum](https://github.com/Aradhya896/dsa/tree/master/0494-target-sum) |
 | [0509-fibonacci-number](https://github.com/Aradhya896/dsa/tree/master/0509-fibonacci-number) |
 | [0516-longest-palindromic-subsequence](https://github.com/Aradhya896/dsa/tree/master/0516-longest-palindromic-subsequence) |
+| [0518-coin-change-ii](https://github.com/Aradhya896/dsa/tree/master/0518-coin-change-ii) |
 | [0583-delete-operation-for-two-strings](https://github.com/Aradhya896/dsa/tree/master/0583-delete-operation-for-two-strings) |
 | [0646-maximum-length-of-pair-chain](https://github.com/Aradhya896/dsa/tree/master/0646-maximum-length-of-pair-chain) |
 | [0678-valid-parenthesis-string](https://github.com/Aradhya896/dsa/tree/master/0678-valid-parenthesis-string) |
@@ -762,11 +764,13 @@
 | [0322-coin-change](https://github.com/Aradhya896/dsa/tree/master/0322-coin-change) |
 | [0416-partition-equal-subset-sum](https://github.com/Aradhya896/dsa/tree/master/0416-partition-equal-subset-sum) |
 | [0494-target-sum](https://github.com/Aradhya896/dsa/tree/master/0494-target-sum) |
+| [0518-coin-change-ii](https://github.com/Aradhya896/dsa/tree/master/0518-coin-change-ii) |
 | [1049-last-stone-weight-ii](https://github.com/Aradhya896/dsa/tree/master/1049-last-stone-weight-ii) |
 ## Complete Knapsack
 |  |
 | ------- |
 | [0322-coin-change](https://github.com/Aradhya896/dsa/tree/master/0322-coin-change) |
+| [0518-coin-change-ii](https://github.com/Aradhya896/dsa/tree/master/0518-coin-change-ii) |
 ## Longest Increasing Subsequence
 |  |
 | ------- |
