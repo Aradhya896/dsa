@@ -51,6 +51,7 @@
 | [0435-non-overlapping-intervals](https://github.com/Aradhya896/dsa/tree/master/0435-non-overlapping-intervals) |
 | [0455-assign-cookies](https://github.com/Aradhya896/dsa/tree/master/0455-assign-cookies) |
 | [0485-max-consecutive-ones](https://github.com/Aradhya896/dsa/tree/master/0485-max-consecutive-ones) |
+| [0494-target-sum](https://github.com/Aradhya896/dsa/tree/master/0494-target-sum) |
 | [0495-teemo-attacking](https://github.com/Aradhya896/dsa/tree/master/0495-teemo-attacking) |
 | [0496-next-greater-element-i](https://github.com/Aradhya896/dsa/tree/master/0496-next-greater-element-i) |
 | [0503-next-greater-element-ii](https://github.com/Aradhya896/dsa/tree/master/0503-next-greater-element-ii) |
@@ -193,6 +194,7 @@
 | [0392-is-subsequence](https://github.com/Aradhya896/dsa/tree/master/0392-is-subsequence) |
 | [0416-partition-equal-subset-sum](https://github.com/Aradhya896/dsa/tree/master/0416-partition-equal-subset-sum) |
 | [0435-non-overlapping-intervals](https://github.com/Aradhya896/dsa/tree/master/0435-non-overlapping-intervals) |
+| [0494-target-sum](https://github.com/Aradhya896/dsa/tree/master/0494-target-sum) |
 | [0509-fibonacci-number](https://github.com/Aradhya896/dsa/tree/master/0509-fibonacci-number) |
 | [0516-longest-palindromic-subsequence](https://github.com/Aradhya896/dsa/tree/master/0516-longest-palindromic-subsequence) |
 | [0583-delete-operation-for-two-strings](https://github.com/Aradhya896/dsa/tree/master/0583-delete-operation-for-two-strings) |
@@ -592,6 +594,7 @@
 | [0090-subsets-ii](https://github.com/Aradhya896/dsa/tree/master/0090-subsets-ii) |
 | [0216-combination-sum-iii](https://github.com/Aradhya896/dsa/tree/master/0216-combination-sum-iii) |
 | [0301-remove-invalid-parentheses](https://github.com/Aradhya896/dsa/tree/master/0301-remove-invalid-parentheses) |
+| [0494-target-sum](https://github.com/Aradhya896/dsa/tree/master/0494-target-sum) |
 | [1863-sum-of-all-subset-xor-totals](https://github.com/Aradhya896/dsa/tree/master/1863-sum-of-all-subset-xor-totals) |
 | [2767-partition-string-into-minimum-beautiful-substrings](https://github.com/Aradhya896/dsa/tree/master/2767-partition-string-into-minimum-beautiful-substrings) |
 | [3211-generate-binary-strings-without-adjacent-zeros](https://github.com/Aradhya896/dsa/tree/master/3211-generate-binary-strings-without-adjacent-zeros) |
@@ -758,6 +761,7 @@
 | ------- |
 | [0322-coin-change](https://github.com/Aradhya896/dsa/tree/master/0322-coin-change) |
 | [0416-partition-equal-subset-sum](https://github.com/Aradhya896/dsa/tree/master/0416-partition-equal-subset-sum) |
+| [0494-target-sum](https://github.com/Aradhya896/dsa/tree/master/0494-target-sum) |
 | [1049-last-stone-weight-ii](https://github.com/Aradhya896/dsa/tree/master/1049-last-stone-weight-ii) |
 ## Complete Knapsack
 |  |
@@ -811,5 +815,6 @@
 |  |
 | ------- |
 | [0416-partition-equal-subset-sum](https://github.com/Aradhya896/dsa/tree/master/0416-partition-equal-subset-sum) |
+| [0494-target-sum](https://github.com/Aradhya896/dsa/tree/master/0494-target-sum) |
 | [1049-last-stone-weight-ii](https://github.com/Aradhya896/dsa/tree/master/1049-last-stone-weight-ii) |
 <!---LeetCode Topics End-->
