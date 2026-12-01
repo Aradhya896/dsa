@@ -1,17 +1,18 @@
 class Solution {
-    public int majorityElement(int[] arr) {
-        HashMap<Integer,Integer> mp=new HashMap<>();
-        int n=arr.length;
-        int k=n/2;
-        int ans=0;
-        for(int i=0;i<n;i++){
-            mp.put(arr[i],mp.getOrDefault(arr[i],0)+1);
-
-        }for(int i=0;i<n;i++){
-           if(mp.get(arr[i])>k){
-            ans=arr[i];
-           }
+    public int majorityElement(int[] nums) {
+         int n=nums.length;
+         int ans=0;
+         HashMap<Integer,Integer>mp=new HashMap<>();
+        for(int i=0;i<nums.length;i++){
+           mp.put(nums[i],mp.getOrDefault(nums[i],0)+1);
         }
+           for(int i=0;i<nums.length;i++){
+            if (mp.get(nums[i]) > n / 2) {
+ ans=nums[i];
+                }}
+            
+            
+           
         return ans;
     }
 }
