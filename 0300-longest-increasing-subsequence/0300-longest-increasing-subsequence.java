@@ -4,21 +4,21 @@ class Solution {
         for(int i[]:dp){
             Arrays.fill(i,-1);
         }
-        return func(nums,0,-1);
+        return func(nums,nums.length-1,-1);
     }
     int func(int nums[],int i,int p){
-        if(i>=nums.length){
+        if(i<0){
             return 0;
         }
         if(dp[i][p+1]!=-1){
             return dp[i][p+1];
         }
         int take=0;
-        if(p==-1 || nums[p]<nums[i]){
-            take=1+func(nums,i+1,i);
+        if(p==-1 || nums[i]<nums[p]){
+            take=1+func(nums,i-1,i);
            
         }
-        int skip=func(nums,i+1,p);
+        int skip=func(nums,i-1,p);
      return dp[i][p+1]= Math.max(take,skip);
     }
 }
