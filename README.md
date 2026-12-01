@@ -76,6 +76,7 @@
 | [0976-largest-perimeter-triangle](https://github.com/Aradhya896/dsa/tree/master/0976-largest-perimeter-triangle) |
 | [0977-squares-of-a-sorted-array](https://github.com/Aradhya896/dsa/tree/master/0977-squares-of-a-sorted-array) |
 | [0983-minimum-cost-for-tickets](https://github.com/Aradhya896/dsa/tree/master/0983-minimum-cost-for-tickets) |
+| [0994-rotting-oranges](https://github.com/Aradhya896/dsa/tree/master/0994-rotting-oranges) |
 | [1004-max-consecutive-ones-iii](https://github.com/Aradhya896/dsa/tree/master/1004-max-consecutive-ones-iii) |
 | [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/Aradhya896/dsa/tree/master/1008-construct-binary-search-tree-from-preorder-traversal) |
 | [1020-number-of-enclaves](https://github.com/Aradhya896/dsa/tree/master/1020-number-of-enclaves) |
@@ -636,6 +637,7 @@
 | [0733-flood-fill](https://github.com/Aradhya896/dsa/tree/master/0733-flood-fill) |
 | [0741-cherry-pickup](https://github.com/Aradhya896/dsa/tree/master/0741-cherry-pickup) |
 | [0931-minimum-falling-path-sum](https://github.com/Aradhya896/dsa/tree/master/0931-minimum-falling-path-sum) |
+| [0994-rotting-oranges](https://github.com/Aradhya896/dsa/tree/master/0994-rotting-oranges) |
 | [1020-number-of-enclaves](https://github.com/Aradhya896/dsa/tree/master/1020-number-of-enclaves) |
 | [1277-count-square-submatrices-with-all-ones](https://github.com/Aradhya896/dsa/tree/master/1277-count-square-submatrices-with-all-ones) |
 | [1572-matrix-diagonal-sum](https://github.com/Aradhya896/dsa/tree/master/1572-matrix-diagonal-sum) |
@@ -693,6 +695,7 @@
 | [0547-number-of-provinces](https://github.com/Aradhya896/dsa/tree/master/0547-number-of-provinces) |
 | [0617-merge-two-binary-trees](https://github.com/Aradhya896/dsa/tree/master/0617-merge-two-binary-trees) |
 | [0733-flood-fill](https://github.com/Aradhya896/dsa/tree/master/0733-flood-fill) |
+| [0994-rotting-oranges](https://github.com/Aradhya896/dsa/tree/master/0994-rotting-oranges) |
 | [1020-number-of-enclaves](https://github.com/Aradhya896/dsa/tree/master/1020-number-of-enclaves) |
 ## Binary Tree
 |  |
