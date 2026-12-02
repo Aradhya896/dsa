@@ -2,22 +2,24 @@ class Solution {
     public int[] findMissingAndRepeatedValues(int[][] grid) {
         int m=grid.length;
         int n=grid[0].length;
-        int arr[]=new int[2];
-        HashMap<Integer,Integer>mp=new HashMap<>();
-
+        long N=m*n;
+        long Sn=N*(N+1)/2;
+        long S2n=(N*(N+1)*(2*N+1))/6;
+        long S1=0;
+        long S2=0;
         for(int i=0;i<m;i++){
             for(int j=0;j<n;j++){
-                mp.put(grid[i][j],mp.getOrDefault(grid[i][j],0)+1);
+             S1+=grid[i][j];
+             S2+=grid[i][j]*grid[i][j];
             }
         }
-        for(int i=1;i<=m*n;i++){
-            if(mp.containsKey(i) && mp.get(i)==2){
-                arr[0]=i;
-            }
-            if(!mp.containsKey(i)){
-                arr[1]=i;
-            }
-        }
-        return arr;
+        long val1=S1-Sn;
+        long val2=S2-S2n;
+        val2=val2/val1;
+        long x=(val1+val2)/2;
+        long y=x-val1;
+int arr[]={(int)x,(int)y};
+return arr;
+        
     }
 }
