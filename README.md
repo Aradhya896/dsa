@@ -25,6 +25,7 @@
 | [0078-subsets](https://github.com/Aradhya896/dsa/tree/master/0078-subsets) |
 | [0079-word-search](https://github.com/Aradhya896/dsa/tree/master/0079-word-search) |
 | [0084-largest-rectangle-in-histogram](https://github.com/Aradhya896/dsa/tree/master/0084-largest-rectangle-in-histogram) |
+| [0088-merge-sorted-array](https://github.com/Aradhya896/dsa/tree/master/0088-merge-sorted-array) |
 | [0090-subsets-ii](https://github.com/Aradhya896/dsa/tree/master/0090-subsets-ii) |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/Aradhya896/dsa/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 | [0118-pascals-triangle](https://github.com/Aradhya896/dsa/tree/master/0118-pascals-triangle) |
@@ -145,6 +146,7 @@
 | [0019-remove-nth-node-from-end-of-list](https://github.com/Aradhya896/dsa/tree/master/0019-remove-nth-node-from-end-of-list) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/Aradhya896/dsa/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0075-sort-colors](https://github.com/Aradhya896/dsa/tree/master/0075-sort-colors) |
+| [0088-merge-sorted-array](https://github.com/Aradhya896/dsa/tree/master/0088-merge-sorted-array) |
 | [0125-valid-palindrome](https://github.com/Aradhya896/dsa/tree/master/0125-valid-palindrome) |
 | [0141-linked-list-cycle](https://github.com/Aradhya896/dsa/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/Aradhya896/dsa/tree/master/0142-linked-list-cycle-ii) |
@@ -350,6 +352,7 @@
 | ------- |
 | [0016-3sum-closest](https://github.com/Aradhya896/dsa/tree/master/0016-3sum-closest) |
 | [0075-sort-colors](https://github.com/Aradhya896/dsa/tree/master/0075-sort-colors) |
+| [0088-merge-sorted-array](https://github.com/Aradhya896/dsa/tree/master/0088-merge-sorted-array) |
 | [0148-sort-list](https://github.com/Aradhya896/dsa/tree/master/0148-sort-list) |
 | [0169-majority-element](https://github.com/Aradhya896/dsa/tree/master/0169-majority-element) |
 | [0242-valid-anagram](https://github.com/Aradhya896/dsa/tree/master/0242-valid-anagram) |
