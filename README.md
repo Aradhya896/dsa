@@ -30,6 +30,7 @@
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/Aradhya896/dsa/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 | [0118-pascals-triangle](https://github.com/Aradhya896/dsa/tree/master/0118-pascals-triangle) |
 | [0120-triangle](https://github.com/Aradhya896/dsa/tree/master/0120-triangle) |
+| [0139-word-break](https://github.com/Aradhya896/dsa/tree/master/0139-word-break) |
 | [0152-maximum-product-subarray](https://github.com/Aradhya896/dsa/tree/master/0152-maximum-product-subarray) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/Aradhya896/dsa/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0154-find-minimum-in-rotated-sorted-array-ii](https://github.com/Aradhya896/dsa/tree/master/0154-find-minimum-in-rotated-sorted-array-ii) |
@@ -198,6 +199,7 @@
 | [0115-distinct-subsequences](https://github.com/Aradhya896/dsa/tree/master/0115-distinct-subsequences) |
 | [0118-pascals-triangle](https://github.com/Aradhya896/dsa/tree/master/0118-pascals-triangle) |
 | [0120-triangle](https://github.com/Aradhya896/dsa/tree/master/0120-triangle) |
+| [0139-word-break](https://github.com/Aradhya896/dsa/tree/master/0139-word-break) |
 | [0152-maximum-product-subarray](https://github.com/Aradhya896/dsa/tree/master/0152-maximum-product-subarray) |
 | [0198-house-robber](https://github.com/Aradhya896/dsa/tree/master/0198-house-robber) |
 | [0213-house-robber-ii](https://github.com/Aradhya896/dsa/tree/master/0213-house-robber-ii) |
@@ -239,6 +241,7 @@
 | [0003-longest-substring-without-repeating-characters](https://github.com/Aradhya896/dsa/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/Aradhya896/dsa/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0037-sudoku-solver](https://github.com/Aradhya896/dsa/tree/master/0037-sudoku-solver) |
+| [0139-word-break](https://github.com/Aradhya896/dsa/tree/master/0139-word-break) |
 | [0141-linked-list-cycle](https://github.com/Aradhya896/dsa/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/Aradhya896/dsa/tree/master/0142-linked-list-cycle-ii) |
 | [0160-intersection-of-two-linked-lists](https://github.com/Aradhya896/dsa/tree/master/0160-intersection-of-two-linked-lists) |
@@ -412,6 +415,7 @@
 | [0079-word-search](https://github.com/Aradhya896/dsa/tree/master/0079-word-search) |
 | [0115-distinct-subsequences](https://github.com/Aradhya896/dsa/tree/master/0115-distinct-subsequences) |
 | [0125-valid-palindrome](https://github.com/Aradhya896/dsa/tree/master/0125-valid-palindrome) |
+| [0139-word-break](https://github.com/Aradhya896/dsa/tree/master/0139-word-break) |
 | [0168-excel-sheet-column-title](https://github.com/Aradhya896/dsa/tree/master/0168-excel-sheet-column-title) |
 | [0205-isomorphic-strings](https://github.com/Aradhya896/dsa/tree/master/0205-isomorphic-strings) |
 | [0242-valid-anagram](https://github.com/Aradhya896/dsa/tree/master/0242-valid-anagram) |
@@ -665,6 +669,7 @@
 |  |
 | ------- |
 | [0070-climbing-stairs](https://github.com/Aradhya896/dsa/tree/master/0070-climbing-stairs) |
+| [0139-word-break](https://github.com/Aradhya896/dsa/tree/master/0139-word-break) |
 | [0509-fibonacci-number](https://github.com/Aradhya896/dsa/tree/master/0509-fibonacci-number) |
 ## Monotonic Stack
 |  |
@@ -859,4 +864,12 @@
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/Aradhya896/dsa/tree/master/0169-majority-element) |
+## Trie
+|  |
+| ------- |
+| [0139-word-break](https://github.com/Aradhya896/dsa/tree/master/0139-word-break) |
+## Brute-Force Search
+|  |
+| ------- |
+| [0139-word-break](https://github.com/Aradhya896/dsa/tree/master/0139-word-break) |
 <!---LeetCode Topics End-->
