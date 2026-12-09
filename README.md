@@ -30,6 +30,7 @@
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/Aradhya896/dsa/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 | [0118-pascals-triangle](https://github.com/Aradhya896/dsa/tree/master/0118-pascals-triangle) |
 | [0120-triangle](https://github.com/Aradhya896/dsa/tree/master/0120-triangle) |
+| [0121-best-time-to-buy-and-sell-stock](https://github.com/Aradhya896/dsa/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0139-word-break](https://github.com/Aradhya896/dsa/tree/master/0139-word-break) |
 | [0152-maximum-product-subarray](https://github.com/Aradhya896/dsa/tree/master/0152-maximum-product-subarray) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/Aradhya896/dsa/tree/master/0153-find-minimum-in-rotated-sorted-array) |
@@ -199,6 +200,7 @@
 | [0115-distinct-subsequences](https://github.com/Aradhya896/dsa/tree/master/0115-distinct-subsequences) |
 | [0118-pascals-triangle](https://github.com/Aradhya896/dsa/tree/master/0118-pascals-triangle) |
 | [0120-triangle](https://github.com/Aradhya896/dsa/tree/master/0120-triangle) |
+| [0121-best-time-to-buy-and-sell-stock](https://github.com/Aradhya896/dsa/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0139-word-break](https://github.com/Aradhya896/dsa/tree/master/0139-word-break) |
 | [0152-maximum-product-subarray](https://github.com/Aradhya896/dsa/tree/master/0152-maximum-product-subarray) |
 | [0198-house-robber](https://github.com/Aradhya896/dsa/tree/master/0198-house-robber) |
