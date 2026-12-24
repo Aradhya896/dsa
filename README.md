@@ -289,6 +289,7 @@
 | [0231-power-of-two](https://github.com/Aradhya896/dsa/tree/master/0231-power-of-two) |
 | [0258-add-digits](https://github.com/Aradhya896/dsa/tree/master/0258-add-digits) |
 | [0268-missing-number](https://github.com/Aradhya896/dsa/tree/master/0268-missing-number) |
+| [0319-bulb-switcher](https://github.com/Aradhya896/dsa/tree/master/0319-bulb-switcher) |
 | [0326-power-of-three](https://github.com/Aradhya896/dsa/tree/master/0326-power-of-three) |
 | [0342-power-of-four](https://github.com/Aradhya896/dsa/tree/master/0342-power-of-four) |
 | [0367-valid-perfect-square](https://github.com/Aradhya896/dsa/tree/master/0367-valid-perfect-square) |
@@ -609,6 +610,7 @@
 ## Brainteaser
 |  |
 | ------- |
+| [0319-bulb-switcher](https://github.com/Aradhya896/dsa/tree/master/0319-bulb-switcher) |
 | [1025-divisor-game](https://github.com/Aradhya896/dsa/tree/master/1025-divisor-game) |
 ## Game Theory
 |  |
