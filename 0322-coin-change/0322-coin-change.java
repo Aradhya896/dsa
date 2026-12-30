@@ -1,32 +1,36 @@
 class Solution {
     public int coinChange(int[] coins, int amount) {
-        int n=coins.length;
-       int dp[][]=new int[n][amount+1];
-       for(int i[]:dp){
-        Arrays.fill(i,-1);
-        }
-        int ans=func(n-1,amount,coins,dp);
-         if(ans==(int)1e9){
-            return -1;
-         }else{
+        int n=coins.length-1;
+       int dp[][]=new int[n+1][amount+1];
+       for(int rows[]:dp){
+        Arrays.fill(rows,-1);
+       }
+        int ans= func(coins.length-1,amount,coins,dp);
+        if(ans!=(int)1e9){
             return ans;
-         }
+        }
+            return -1;
+        
     }
-    int func(int i, int target,int coins[],int dp[][]){
-        if(target==0){
+    int func(int i, int amt,int coins[],int dp[][]){
+        if(amt==0){
             return 0;
         }
-        if(target<0 || i<0){
-            return (int)1e9;
-
-        }if(dp[i][target]!=-1){
-            return dp[i][target];
-        }
-       
-        int take=1+func(i,target-coins[i],coins,dp);
-        int notTake=func(i-1,target,coins,dp);
         
+        if(amt<0 || i<0){
+           return (int)1e9; 
+        }
+        if(dp[i][amt]!=-1){
+            return dp[i][amt];
+        }
+        int c1=0;
+        int c2=0;
        
-        return  dp[i][target]=Math.min(take,notTake);
+            c1=1+func(i,amt-coins[i],coins,dp);
+        
+        c2=func(i-1,amt,coins,dp);
+
+        return dp[i][amt]=Math.min(c1,c2);
+       
     }
 }
