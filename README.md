@@ -335,6 +335,7 @@
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Aradhya896/dsa/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0209-minimum-size-subarray-sum](https://github.com/Aradhya896/dsa/tree/master/0209-minimum-size-subarray-sum) |
 | [0268-missing-number](https://github.com/Aradhya896/dsa/tree/master/0268-missing-number) |
+| [0278-first-bad-version](https://github.com/Aradhya896/dsa/tree/master/0278-first-bad-version) |
 | [0300-longest-increasing-subsequence](https://github.com/Aradhya896/dsa/tree/master/0300-longest-increasing-subsequence) |
 | [0349-intersection-of-two-arrays](https://github.com/Aradhya896/dsa/tree/master/0349-intersection-of-two-arrays) |
 | [0367-valid-perfect-square](https://github.com/Aradhya896/dsa/tree/master/0367-valid-perfect-square) |
@@ -881,4 +882,8 @@
 |  |
 | ------- |
 | [0139-word-break](https://github.com/Aradhya896/dsa/tree/master/0139-word-break) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/Aradhya896/dsa/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
